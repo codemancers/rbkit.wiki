@@ -4,12 +4,12 @@ Refer issue #11
 
 ```c
 enum EventType {
-  NEW_OBJECT,
-  FREE_OBJECT,
-  GC_START,
+  obj_created,
+  obj_destroyed,
+  gc_start,
   GC_END_MARK,
-  GC_END_SWEEP,
-  OBJECT_SPACE_DUMP
+  gc_end_s,
+  object_space_dump,
 };
 ```
 
@@ -32,7 +32,7 @@ are sent as the payload.
 
 ```yaml
 {
-  event_type: NEW_OBJECT,
+  event_type: obj_created,
   timestamp: <timestamp in milliseconds>,
   payload: {
     object_id: <OBJECT_ID_IN_HEX>,
@@ -45,7 +45,7 @@ are sent as the payload.
 
 ```yaml
 {
-  event_type: FREE_OBJECT,
+  event_type: obj_destroyed,
   timestamp: <timestamp in milliseconds>,
   payload: {
     object_id: <OBJECT_ID_IN_HEX>
@@ -59,7 +59,7 @@ When the GC_START event is triggered, no payload is sent.
 
 ```yaml
 {
-  event_type: GC_START,
+  event_type: gc_start,
   timestamp: <timestamp in milliseconds>,
 }
 ```
@@ -70,7 +70,7 @@ When the GC_END_SWEEP event is triggered, no payload is sent.
 
 ```yaml
 {
-  event_type: GC_END_SWEEP,
+  event_type: gc_end_s,
   timestamp: <timestamp in milliseconds>,
 }
 ```
@@ -79,7 +79,7 @@ When the GC_END_SWEEP event is triggered, no payload is sent.
 
 ```yaml
 {
-  event_type: OBJECT_SPACE_DUMP,
+  event_type: object_space_dump
   timestamp: <timestamp in milliseconds>,
   payload: [
     {
