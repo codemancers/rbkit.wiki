@@ -1,4 +1,4 @@
-(Copied from the issue related to this)
+Refer issue #11 
 
 ## Event types
 
