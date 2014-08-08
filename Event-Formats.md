@@ -10,6 +10,7 @@ enum EventType {
   GC_END_MARK,
   gc_end_s,
   object_space_dump,
+  gc_stats
 };
 ```
 
