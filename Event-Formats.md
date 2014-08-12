@@ -88,7 +88,8 @@ When the GC_END_SWEEP event is triggered, no payload is sent.
       class_name: <CLASS_NAME>,
       references: [<OBJECT_ID_IN_HEX>, <OBJECT_ID_IN_HEX>, ... ],
       file: <FILE_PATH>,
-      line: <LINE_NUMBER>
+      line: <LINE_NUMBER>,
+      size: <SIZE>
     },
     ...
   ]
