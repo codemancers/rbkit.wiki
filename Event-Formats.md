@@ -2,16 +2,17 @@ Refer issue #11
 
 ## Event types
 
-```c
-enum EventType {
-  obj_created,
-  obj_destroyed,
-  gc_start,
-  GC_END_MARK,
-  gc_end_s,
-  object_space_dump,
-  gc_stats
-};
+```yaml
+[
+  "event_collection",
+  "obj_created",
+  "obj_destroyed",
+  "gc_start",
+  "gc_end_m",
+  "gc_end_s",
+  "object_space_dump",
+  "gc_stats"
+]
 ```
 
 ## Message frames
@@ -23,6 +24,23 @@ Generic message frame is of the format :
   event_type: <EventType>,
   timestamp: <timestamp in milliseconds>,
   payload: <PAYLOAD> # Optional
+}
+```
+
+### Message frame for event_collection :
+
+All events are aggregated in the server and sent as the payload of a special
+type of event named `event_collection`. The payload will be an array containing
+other event messages.
+
+```yaml
+{
+  event_type: "event_collection",
+  timestamp: <timestamp in milliseconds>,
+  payload: [
+    {event_type: <EVENT_TYPE>, timestamp: <TIMESTAMP>, payload: <PAYLOAD>},
+    {event_type: <EVENT_TYPE>, timestamp: <TIMESTAMP>, payload: <PAYLOAD>}
+  ]
 }
 ```
 
