@@ -36,6 +36,7 @@ other event messages.
 ```yaml
 {
   event_type: "event_collection",
+  message_counter: <incrementing counter>,
   timestamp: <timestamp in milliseconds>,
   payload: [
     {event_type: <EVENT_TYPE>, timestamp: <TIMESTAMP>, payload: <PAYLOAD>},
