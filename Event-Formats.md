@@ -1,18 +1,37 @@
-Refer issue #11 
+Refer [issue #11](https://github.com/code-mancers/rbkit/issues/11) for some history. 
 
 ## Event types
 
-```yaml
-[
-  "event_collection",
-  "obj_created",
-  "obj_destroyed",
-  "gc_start",
-  "gc_end_m",
-  "gc_end_s",
-  "object_space_dump",
-  "gc_stats"
-]
+EventType is an integer value indicating the type of event
+contained in the message. It's basically the following enum : 
+
+```c
+enum EventType {
+  obj_created,
+  obj_destroyed,
+  gc_start,
+  gc_end_m,
+  gc_end_s,
+  object_space_dump,
+  gc_stats,
+  event_collection
+}
+```
+
+ie, 
+
+```ruby
+# Rbkit::EVENT_TYPES
+{
+  "obj_created"       => 0,
+  "obj_destroyed"     => 1,
+  "gc_start"          => 2,
+  "gc_end_m"          => 3,
+  "gc_end_s"          => 4,
+  "object_space_dump" => 5,
+  "gc_stats"          => 6,
+  "event_collection"  => 7
+}
 ```
 
 ## Message frames
