@@ -123,6 +123,7 @@ When the GC_END_SWEEP event is triggered, no payload is sent.
   payload: [
     {
       object_id: <OBJECT_ID_IN_HEX>,
+      snapshot_no: <SNAPSHOT_COUNT>,
       class_name: <CLASS_NAME>,
       references: [<OBJECT_ID_IN_HEX>, <OBJECT_ID_IN_HEX>, ... ],
       file: <FILE_PATH>,
