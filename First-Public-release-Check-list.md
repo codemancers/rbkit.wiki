@@ -1,11 +1,15 @@
 This Wiki documents things we need to do for first public release:
 
-1. Fix and merge handshake Pull request. https://github.com/code-mancers/rbkit/pull/86
-2. merge https://github.com/code-mancers/rbkit/pull/83
-3. Merge https://github.com/code-mancers/rbkit-client/pull/134
-4. Fix a crash that happens when you disconnect without connecting from a Process.
-5. Test and verify rbkit gem installation on various platforms, even without using rbkit method.
-6. Make Static build for OSX.
-7. Make static build for Linux.
-8. Document basic usage at http://rbkit.readme.io/
-9. Make first public release.
+* Fix and merge handshake Pull request. https://github.com/code-mancers/rbkit/pull/86
+* merge https://github.com/code-mancers/rbkit/pull/83
+* Merge https://github.com/code-mancers/rbkit-client/pull/134
+* There is a bug in GC generation info I think. This information is almost always reset whenever
+a snapshot is taken. I also think that Ruby itself keeps track of object's generation btw, so we 
+should modify object snapshot protocol to send object's generation as well, rather than ourselves
+keeping track of that.
+* Fix a crash that happens when you disconnect without connecting from a Process.
+* Test and verify rbkit gem installation on various platforms, even without using rbkit method.
+* Make Static build for OSX.
+* Make static build for Linux.
+* Document basic usage at http://rbkit.readme.io/
+* Make first public release.
