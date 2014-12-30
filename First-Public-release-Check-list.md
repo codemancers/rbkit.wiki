@@ -7,7 +7,7 @@ This Wiki documents things we need to do for first public release:
 a snapshot is taken. I also think that Ruby itself keeps track of object's generation btw, so we 
 should modify object snapshot protocol to send object's generation as well, rather than ourselves
 keeping track of that.
-* Fix a crash that happens when you disconnect without connecting from a Process.
+* Fix a crash in desktop client that happens when you disconnect without connecting from a Process.
 * Test and verify rbkit gem installation on various platforms, even without using rbkit method.
 * Make Static build for OSX.
 * Make static build for Linux.
