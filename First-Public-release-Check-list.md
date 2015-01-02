@@ -1,8 +1,8 @@
 This Wiki documents things we need to do for first public release:
 
-* Fix and merge handshake Pull request. https://github.com/code-mancers/rbkit/pull/86 (Owner : Emil)
-* merge https://github.com/code-mancers/rbkit/pull/83 (Owner: Yuva)
-* Merge https://github.com/code-mancers/rbkit-client/pull/134 (Owner : Yuva)
+* ~Fix and merge handshake Pull request. https://github.com/code-mancers/rbkit/pull/86 (Owner : Emil)~
+* ~merge https://github.com/code-mancers/rbkit/pull/83 (Owner: Yuva)~
+* ~Merge https://github.com/code-mancers/rbkit-client/pull/134 (Owner : Yuva)~
 * There is a bug in GC generation info I think. This information is almost always reset whenever
 a snapshot is taken. I also think that Ruby itself keeps track of object's generation btw, so we 
 should modify object snapshot protocol to send object's generation as well, rather than ourselves
