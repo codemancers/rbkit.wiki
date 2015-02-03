@@ -30,3 +30,4 @@ keep gathering data past `t2` unless user explicitly ends CPU profiling session.
 
 ### Enhancements to Desktop app for CPU profiling
 
+I think a lot of Desktop UI will become clearer when we have bit of idea about format of data for cpu profiling. But roughly, even tabs etc has to be redesigned a bit to make room for CPU profiling. 
