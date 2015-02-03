@@ -6,7 +6,7 @@ This Wiki is a rough spec of changes for next release. We are creating tickets i
 
 ### General Core enhancement
 
-* Sometimes sending a really large profiling dump is not possible and hence a message must be split by the Server and processed correctly by the client ( DONE )
+* ~~Sometimes sending a really large profiling dump is not possible and hence a message must be split by the Server and processed correctly by the client.~~
 * We need more fine tuned way of turning on traces and turning off traces. This should be possible at anytime during lifetime of ruby application.
 * Even when traces are *on* a client may choose to not receive events for those traces. For example, object traces may be on, but client may not care about receiving live object creation and deletion events. This should be supported.
 * It should be possible to turn on and off, all data client receives.
